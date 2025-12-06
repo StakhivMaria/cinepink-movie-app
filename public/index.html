@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <!--
+      =====================================================================
+      ЗАВДАННЯ 4: Mobile first підхід
+      =====================================================================
+      - Цей 'viewport' тег є КРИТИЧНО ВАЖЛИВИМ для мобільної адаптації.
+      - Він "каже" браузеру використовувати ширину екрану пристрою
+      - (width=device-width) та не масштабувати сторінку (initial-scale=1).
+      - Без нього 'mobile-first' стилі не будуть працювати коректно.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+            name="description"
+            content="Web site created using create-react-app"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!--
+      =====================================================================
+      ЗАВДАННЯ 11: Унікальна тематика
+      =====================================================================
+      - Ми змінюємо заголовок вкладки браузера, щоб він відповідав
+      - нашій унікальній темі "CinePink".
+    -->
+    <title>CinePink Portal</title>
+</head>
+<body>
+<noscript>You need to enable JavaScript to run this app.</noscript>
+<!--
+  =====================================================================
+  ГОЛОВНА ТОЧКА ВХОДУ REACT
+  =====================================================================
+  - Це 'div', в який "монтується" весь наш React-додаток.
+  - Файл 'src/index.js' знаходить цей елемент за 'id="root"'
+  - і вставляє в нього весь наш <App /> з усіма
+  - компонентами, сторінками та логікою.
+-->
+<div id="root"></div>
+
+</body>
+</html>
